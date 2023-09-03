@@ -1,9 +1,9 @@
 Welcome to the test2 wiki!
 
 # Table of content 
-1. [Functional documentation]
+1. [Functional documentation](#Functional-documentation)
 
-2. [Task oriented documentation]
+2. [Task oriented documentation](oriented-documentation)
 
 
 <div align="left">
