@@ -1,4 +1,4 @@
-Welcome to the test2 wiki!
+
 
 # Table of content 
 1. [Functional documentation](Functional-documentation)
@@ -25,3 +25,4 @@ Welcome to the test2 wiki!
 |--------------| ------------- |
 |briefly | step by step |
 | fghjkl|ghjkl|
+|sdfghj|fghjk|
