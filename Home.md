@@ -3,7 +3,7 @@
 # Table of content 
 1. [Functional documentation](Functional-documentation)
 
-2. [Task oriented documentation](oriented-documentation)
+2. [Task oriented documentation]
 
 
 <div align="left">
